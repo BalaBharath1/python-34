@@ -1,0 +1,24 @@
+# 11. Read a file line by line
+def read_file(path):
+    with open(path) as f:
+        return f.readlines()
+
+# 12. Write to a file
+def write_file(path, content):
+    with open(path, 'w') as f:
+        f.write(content)
+
+# 13. Count words in a file
+def count_words(path):
+    with open(path) as f:
+        return len(f.read().split())
+
+# 14. Append to a file
+def append_file(path, content):
+    with open(path, 'a') as f:
+        f.write(content)
+
+# 15. Find longest line in a file
+def longest_line(path):
+    with open(path) as f:
+        return max(f, key=len)
